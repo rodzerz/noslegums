@@ -1,0 +1,13 @@
+<?php
+
+$host = "localhost";
+$user = "root";
+$password = "";
+$dbname = "users_db";
+
+$conn = mysqli_connect($host, $user, $password, $dbname);
+
+if (!$conn) {
+    die("Savienojuma kļūda: " . mysqli_connect_error());
+}
+?>
